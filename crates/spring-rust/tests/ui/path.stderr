@@ -1,0 +1,5 @@
+error: route paths must begin with / and cannot contain query strings, fragments or empty segments
+ --> tests/ui/path.rs:3:19
+  |
+3 | #[rest_controller("api")]
+  |                   ^^^^^

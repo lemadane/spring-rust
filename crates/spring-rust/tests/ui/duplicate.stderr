@@ -1,0 +1,5 @@
+error: duplicate HTTP method and path in controller
+ --> tests/ui/duplicate.rs:7:11
+  |
+7 |     #[get("/hello")]
+  |           ^^^^^^^^

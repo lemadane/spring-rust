@@ -1,0 +1,28 @@
+[package]
+name = "spring-rust"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+spring-rust-core.workspace = true
+spring-rust-config.workspace = true
+spring-rust-web = { workspace = true, optional = true }
+spring-rust-macros = { workspace = true, optional = true }
+tokio = { workspace = true, optional = true }
+
+[features]
+default = ["web", "macros"]
+web = ["dep:spring-rust-web", "dep:tokio"]
+macros = ["dep:spring-rust-macros", "dep:tokio"]
+actuator = ["web", "spring-rust-web/actuator"]
+
+[dev-dependencies]
+trybuild.workspace = true
+tower.workspace = true
+serde.workspace = true

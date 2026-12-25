@@ -1,0 +1,27 @@
+[package]
+name = "spring-rust-web"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+spring-rust-core.workspace = true
+spring-rust-config.workspace = true
+spring-rust-actuator = { workspace = true, optional = true }
+axum.workspace = true
+tokio.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[features]
+default = []
+actuator = ["dep:spring-rust-actuator"]
+
+[dev-dependencies]
+tower.workspace = true

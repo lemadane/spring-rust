@@ -1,0 +1,18 @@
+[package]
+name = "todo-htmx"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+spring-rust.workspace = true
+serde.workspace = true
+rssr = { git = "https://github.com/lemadane/rssr.git", rev = "2c3a7f2108b563aca933c6602818cca90f6796f0" }
+
+[dev-dependencies]
+tokio.workspace = true
+tower.workspace = true

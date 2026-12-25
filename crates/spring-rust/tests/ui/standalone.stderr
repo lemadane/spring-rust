@@ -1,0 +1,7 @@
+error: HTTP route attributes must be inside a #[rest_controller("/prefix")] impl
+ --> tests/ui/standalone.rs:1:1
+  |
+1 | #[spring_rust::get("/hello")]
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: this error originates in the attribute macro `spring_rust::get` (in Nightly builds, run with -Z macro-backtrace for more info)
